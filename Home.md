@@ -4,7 +4,7 @@ This is a basic bookkeeping and accounting system. It is useable with appropriat
 
 Development is on going with particular attention to interface level entry validity checks and printing as high priorities. Python printer access remains more complex than I think it should be and that may end up as a good general project to address for me. At this time the use of tkinter gets in the way of sending widget contents to the printer - vis-a-vis canvas being postscript bound. There are lots of open source tools to get around this including good old GIMP as well as pandoc workarounds.
 
-# Using OpenAccounting
+# OpenAccounting
 
 The manual for this application will for now be served by this wiki. With that in mind I will start with a quick bookkeeping rudiments overview in the context of this software. If you have your own how to resources or don't need such a review, my apologies it I speak below your level. I like to think the interface is pretty intuitive if you have bookkeeping or accounting backgrounds.
 
