@@ -1,2 +1,2 @@
 Introduction
-next ... the Use of the System
+next, ... Using of the Accounting System
