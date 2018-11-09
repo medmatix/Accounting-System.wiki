@@ -1,3 +1,3 @@
-Page 1 - Introduction,  
+page  The Accounting System
   
-next ... Using of the Accounting System
+next ... 
