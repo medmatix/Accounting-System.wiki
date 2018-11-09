@@ -1,3 +1,3 @@
-page  The Accounting System
+a page of The Accounting System Manual
   
 next ... 
