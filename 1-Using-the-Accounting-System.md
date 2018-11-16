@@ -31,5 +31,3 @@ What you bring into the business is an investment by you. However, it is money y
 ### The General Accounts of the Ledger
 
 Thus the accounts in the basic start-up are 100, 120, 200, 220 and 300 (plus two more discussed below - - Income or Revenue called 400 and Expenses or Costs called 500) These 7 accounts are automatically created by the system when you select New from the File menu the first time.
-
-![](https://github.com/medmatix/Accounting-System/blob/master/Blank%20General%20Ledger.png)
