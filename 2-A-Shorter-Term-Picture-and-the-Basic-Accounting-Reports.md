@@ -14,6 +14,6 @@ The shorter term picture is seen in the day to day Income and cost record. This 
 
 For reasons that will become clear later the Revenue accounts are considered as Credit accounts and the Expense accounts are considered Debit accounts. The difference between the Revenue and the Expenses is the Net Income or Profit of the company. It the expenses exceed revenue the net income is clearly negative which is ok for early operations but definitely not our goal.
 
-At the end of the year any income left in the business is clearly a reinvestment by the own (what they have not drawn their salary from). The Net income if shown therefor as an entry in the equity account and that is why income is a credit - because it is shown on the balance sheet on the credit side with the equity. The Expenses must therefore be a Debit account to balance things off.
+At the end of the year any income left in the business is clearly a reinvestment by the owner (what they have not drawn as their salary). The Net income if shown therefor as an entry in the equity account and that is why income is a credit - because it is shown on the balance sheet on the credit side with the equity. The Expenses must therefore be a Debit account to balance things off.
 
 So there you have it. Nothing left but the details - see the screen shots for illustration.
