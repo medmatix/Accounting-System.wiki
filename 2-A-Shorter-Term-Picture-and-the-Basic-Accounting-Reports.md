@@ -4,6 +4,10 @@ You may put record of all you invoices you issue to customers into account 400 i
 
 This constitutes the bare bones bookkeeping or accounting system. Each Ledger account has a record of financial activity of each with a running balance. You can see what is going on with each part of you business by scanning these Ledger Account records. Soon you will want a summary of the account balance at any point to see the big picture. Otherwise it's easy to get lost in minutiae and not see where the business is going.
 
+Here is a paper system sample page of A General Ledger Account book
+
+![A Paper General Leger account](https://github.com/medmatix/Accounting-System/blob/master/Blank%20General%20Ledger.png)
+
 ### Accounting Reports
 
 The summary of accounts are divided along big picture and bigger picture lines. Your revenue and expenses are what is happening to your business from week to months - up to usually a year. From year to year the bigger picture is told by the Assets Liabilities (and Equity) accounts. We will discuss how we transition from yearly business cycles to longer term later - it's called closing out the books or year end processing.
