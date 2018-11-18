@@ -12,7 +12,7 @@ Another view is the Report of the General Journal contents.
 
 ![Journal Report](https://github.com/medmatix/Accounting-System/blob/master/images/Journal2.png)
 
-When we go to the activity menu, we can bring up the Journal Entry form by clicking 'Journal Entry'. 
+When we go to the activity menu, as we can see in the first screen shot above, we can then bring up the Journal Entry form by clicking 'Journal Entry'. 
 
 ![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
 
@@ -23,3 +23,8 @@ Ok, lets do an actual journal entry to post a payment received on an account rec
 Oops, the Money was credited to general assets instead of the Bank Specific account. We correct this with and adjusting entry!
 
 ![Adjusting Journal Entry](https://github.com/medmatix/Accounting-System/blob/master/images/Journal5.png)
+
+And the journal is now corrected.
+
+![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/Journal6.png)
+
