@@ -16,15 +16,29 @@ When we go to the activity menu, as we can see in the first screen shot above, w
 
 ![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
 
+For interest the form is in front or a display report of a single transaction that has several associated accounting memos.
+
 Ok, lets do an actual journal entry to post a payment received on an account receivable. As we can see in the General Journal report to the left below, we have a sales invoice (#123) for a Mrs Jones. The invoice is the source document, but I have not shown it here.
 
 ![Paying an invoice](https://github.com/medmatix/Accounting-System/blob/master/images/Journal4.png)
 
-Oops, the Money was credited to general assets instead of the Bank Specific account. We correct this with and adjusting entry!
+Oops, the Money was credited to the General assets account 100 instead of the Bank Specific account 110. This would be fine if we hadn't created the specific bank account for this purpose. We correct this with and adjusting entry!
 
 ![Adjusting Journal Entry](https://github.com/medmatix/Accounting-System/blob/master/images/Journal5.png)
 
 And the journal is now corrected.
 
 ![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/Journal6.png)
+
+Check out the corresponding the General Ledger account for the bank where it all was posted - automatically. That's the nice thing about computer accounting systems. No more weekly or daily batch posting.
+
+![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/Journal6.png)
+
+Now, let's pay the electric bill,
+
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
+
+We can see the income and expense position of the business by calling for the Income Statement Report.
+
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
 
