@@ -34,7 +34,7 @@ Nope, I also put the income from Mrs Jones purchase as and expense. We need to c
 
 Look at the revenue and expense accounts to see what I did.We can see the income and expense position of the business by calling for the Income Statement Report.
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/RevnExp1.png)
+![A Revenue Statement](https://github.com/medmatix/Accounting-System/blob/master/images/RevnExp1.png)
 
 Now the income is in general sales and removed from the expenses. But notice at all times the balance of edits to credits was maintained. We just elected to show the money as an expense - it became a minus expense so the balance was maintained.
 
@@ -44,11 +44,15 @@ Check out the corresponding the General Ledger account for the bank where it all
 
 Now, let's look at how we paid the electric bill evident above in the Income statement.
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal7.png)
+![Bill Payment Journal Entry](https://github.com/medmatix/Accounting-System/blob/master/images/Journal7.png)
 
-We can check the accounting integrity with a trial balance at any time. But it's up to us to make sure we assign the incoming and outgoing money to the correct accounts. 
+We can check the accounting integrity with a trial balance at any time. But it's up to us to make sure we assign the incoming and outgoing money to the correct accounts. No matter what, everything done by you to the business record is done with the General Journal. The are many ways to look at what was done and how the business going.
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/trialbalance1.png)
+![A Trial Balance](https://github.com/medmatix/Accounting-System/blob/master/images/trialbalance1.png)
+
+The Bigger picture you'll recall is the Balance Sheet.
+
+![Balance Sheet](https://github.com/medmatix/Accounting-System/blob/master/images/balancesheet1.png)
 
 
 
