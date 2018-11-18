@@ -26,19 +26,32 @@ Oops, the Money was credited to the General assets account 100 instead of the Ba
 
 ![Adjusting Journal Entry](https://github.com/medmatix/Accounting-System/blob/master/images/Journal5.png)
 
-And the journal is now corrected.
+And the journal is now corrected, right?
 
 ![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/Journal6.png)
+
+Nope, I also put the income from Mrs Jones purchase as and expense. We need to correct that with another adjusting journal entry.
+
+Look at the revenue and expense accounts to see what I did.We can see the income and expense position of the business by calling for the Income Statement Report.
+
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/RevnExp1.png)
+
+Now the income is in general sales and removed from the expenses. But notice at all times the balance of edits to credits was maintained. We just elected to show the money as an expense - it became a minus expense so the balance was maintained.
 
 Check out the corresponding the General Ledger account for the bank where it all was posted - automatically. That's the nice thing about computer accounting systems. No more weekly or daily batch posting.
 
 ![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/LdgerAcct1.png)
 
-Now, let's pay the electric bill,
+Now, let's look at how we paid the electric bill evident above in the Income statement.
 
 ![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal7.png)
 
-We can see the income and expense position of the business by calling for the Income Statement Report.
+We can check the accounting integrity with a trial balance at any time. But it's up to us to make sure we assign the incoming and outgoing money to the correct accounts. 
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/RevnExp1.png)
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/trialbalance1.png)
+
+
+
+
+
 
