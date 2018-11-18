@@ -32,13 +32,13 @@ And the journal is now corrected.
 
 Check out the corresponding the General Ledger account for the bank where it all was posted - automatically. That's the nice thing about computer accounting systems. No more weekly or daily batch posting.
 
-![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/Journal6.png)
+![Adjusted Journal](https://github.com/medmatix/Accounting-System/blob/master/images/LdgerAcct1.png)
 
 Now, let's pay the electric bill,
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal7.png)
 
 We can see the income and expense position of the business by calling for the Income Statement Report.
 
-![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/Journal3.png)
+![Journal Entry Form](https://github.com/medmatix/Accounting-System/blob/master/images/RevnExp1.png)
 
